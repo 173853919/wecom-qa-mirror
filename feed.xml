@@ -1,16 +1,2 @@
-<?xml version="1.0" encoding="utf-8"?>
-<feed xmlns="http://www.w3.org/2005/Atom">
-<title>企微文档只读镜像 · 更新</title>
-<id>urn:wecom-mirror:feed</id>
-<updated>2026-12-25T01:32:19.583Z</updated>
-<link rel="alternate" href="/"/>
-<link rel="self" href="/feed.xml"/>
-<entry>
-<title>信息化-标准问答对模版-责任人谭联族</title>
-<id>urn:wecom-mirror:smartsheet-b9ec6b0243ad07ad206ce7c792f98b19:80eafd5a591bb697</id>
-<link href="/docs/smartsheet-b9ec6b0243ad07ad206ce7c792f98b19.html"/>
-<updated>2026-12-24T09:00:22.168Z</updated>
-<category term="smartsheet"/>
-<summary>智能表格：信息化-标准问答对模版-责任人谭联族</summary>
-</entry>
-</feed>
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>只读镜像</title><id>urn:mirror:none</id><updated>2026-12-28T09:00:00Z</updated></feed>
